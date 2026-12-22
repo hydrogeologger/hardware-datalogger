@@ -1,4 +1,4 @@
-[Design]
+﻿[Design]
 Version=1.0
 HierarchyMode=2
 ChannelRoomNamingStyle=0
@@ -479,7 +479,7 @@ ParamVariationCount=0
 
 [Parameter1]
 Name=_Revision
-Value=3.2.1B
+Value=3.3.0
 
 [Configuration1]
 Name=Default Configuration
